@@ -1,13 +1,11 @@
-<h1 align="center">📚 TOPCollege — Management</h1>
-<p align="center"><b>Менеджмент в профессиональной деятельности</b></p>
-<p align="center">TOP Academy · 2026</p>
-<p align="center"><img alt="Management" src="https://img.shields.io/badge/Management-IT-2563eb?style=for-the-badge"> <img alt="Topics" src="https://img.shields.io/badge/Topics-7-2ea44f?style=for-the-badge"></p>
+<h1 align="center"> TOPCollege — Management</h1>
 
-## 📖 О репозитории
+
+##  О репозитории
 
 Домашние, самостоятельные и практические работы по менеджменту. Оригинальные материалы преподавателя и выполненные работы хранятся отдельно.
 
-## 📂 Содержание
+##  Содержание
 
 | № | Тема | Задания | Практика |
 |:---:|---|---|---|
@@ -19,17 +17,17 @@
 | 06 | [Матрица ответственности RACI](./06-raci/) | [Открыть](./06-raci/Задания/) | [Открыть](./06-raci/Практика/) |
 | 07 | [Управление рисками](./07-risk-management/) | [Открыть](./07-risk-management/Задания/) | [Открыть](./07-risk-management/Практика/) |
 
-## 📌 Дополнительные материалы
+##  Дополнительные материалы
 
 [Иллюстрация к практической работе](./additional-materials/) — без указания конкретной темы.
 
-## 🛠 Форматы
+##  Форматы
 
 - PDF — условия и материалы преподавателя.
 - DOCX — выполненные работы.
 - ZIP — комплект материалов по управлению рисками.
 
-## 👨‍💻 Автор
+## Автор
 
 [FloRiN](https://github.com/fLORIN-org) · TOP Academy
 
